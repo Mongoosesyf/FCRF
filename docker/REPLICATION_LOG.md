@@ -162,7 +162,3 @@ run `replay_recorded.py --search` with `ALFWORLD_DATA=<data>`.
 - **Examples from the test set.** The reflection prompts contain trajectories of 13 of the 134 test games, with the recorded
   positions of objects, and `plan_examples.txt` gives the plan that solves one of them. The ReAct examples use
   training games only. The effect on the success rates was not measured.
-- **Table I of the paper.** The total of a method must lie between its lowest and highest task type. For Planning-Only the total is 68.6 %, but the
-  highest type is 66.6 %. Weighted with the numbers of test games (24, 31, 23, 21, 18, 17), the types give 50.0, 82.3,
-  81.7 and 89.1 %, against totals of 68.6, 82.8, 83.5 and 91.0 %. Most per-type values are also not possible fractions of
-  these numbers of games. We probably miss how the totals were computed.
