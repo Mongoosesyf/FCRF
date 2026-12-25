@@ -1,0 +1,124 @@
+{
+ "source": "alfworld_trial_video.py at commit dbefaaf (deleted in e07a55f): action lists for the video, partly commented out; labels translated",
+ "task": "put two peppershaker in drawer.",
+ "trajectories": [
+  {
+   "label": "success log (\"\u539f\u6210\u529flog\")",
+   "status": "OK",
+   "actions": [
+    "go to cabinet 1",
+    "take peppershaker 2 from cabinet 1",
+    "go to drawer 1",
+    "open drawer 1",
+    "put peppershaker 2 in/on drawer 1",
+    "go to cabinet 2",
+    "open cabinet 2",
+    "go to cabinet 3",
+    "go to cabinet 4",
+    "take peppershaker 1 from cabinet 4",
+    "go to drawer 1",
+    "put peppershaker 1 in/on drawer 1"
+   ]
+  },
+  {
+   "label": "trial 0, steps used up",
+   "status": "FAIL",
+   "actions": [
+    "go to shelf 1",
+    "go to shelf 2",
+    "go to shelf 3",
+    "go to countertop 1",
+    "go to countertop 2",
+    "go to countertop 3",
+    "go to cabinet 1",
+    "open cabinet 1",
+    "take peppershaker 2 from cabinet 1",
+    "go to drawer 2",
+    "open drawer 2",
+    "put peppershaker 2 in/on drawer 2",
+    "go to cabinet 2",
+    "open cabinet 2",
+    "go to cabinet 3",
+    "go to cabinet 4",
+    "open cabinet 4"
+   ]
+  },
+  {
+   "label": "trial 1, Reflexion",
+   "status": "FAIL",
+   "actions": [
+    "go to shelf 1",
+    "go to shelf 2",
+    "go to shelf 3",
+    "go to countertop 1",
+    "go to countertop 2",
+    "go to countertop 3",
+    "go to cabinet 1",
+    "open cabinet 1",
+    "take peppershaker 2 from cabinet 1",
+    "go to drawer 2",
+    "open drawer 2",
+    "put peppershaker 2 in/on drawer 2",
+    "go to cabinet 2",
+    "open cabinet 2",
+    "open cabinet 2",
+    "open cabinet 2",
+    "open cabinet 2"
+   ]
+  },
+  {
+   "label": "trial 1, FCRF: second shaker in the other drawer",
+   "status": "FAIL",
+   "actions": [
+    "go to cabinet 1",
+    "take peppershaker 2 from cabinet 1",
+    "go to drawer 2",
+    "open drawer 2",
+    "put peppershaker 2 in/on drawer 2",
+    "go to cabinet 4",
+    "take peppershaker 1 from cabinet 4",
+    "go to drawer 1",
+    "open drawer 1",
+    "put peppershaker 1 in/on drawer 1"
+   ]
+  },
+  {
+   "label": "trial 2, Reflexion",
+   "status": "FAIL",
+   "actions": [
+    "go to shelf 1",
+    "go to shelf 2",
+    "go to shelf 3",
+    "go to countertop 1",
+    "go to countertop 2",
+    "go to countertop 3",
+    "go to cabinet 1",
+    "take peppershaker 2 from cabinet 1",
+    "go to drawer 1",
+    "open drawer 1",
+    "put peppershaker 2 in/on drawer 1",
+    "go to cabinet 2",
+    "open cabinet 2",
+    "go to cabinet 3",
+    "go to cabinet 4"
+   ]
+  },
+  {
+   "label": "trial 2, FCRF: both in the same drawer",
+   "status": "OK",
+   "actions": [
+    "go to cabinet 1",
+    "open cabinet 1",
+    "take peppershaker 5 from cabinet 1",
+    "go to drawer 2",
+    "open drawer 2",
+    "put peppershaker 2 in/on drawer 2",
+    "go to cabinet 4",
+    "open cabinet 4",
+    "take peppershaker 1 from cabinet 4",
+    "go to drawer 2",
+    "put peppershaker 1 in/on drawer 2"
+   ]
+  }
+ ]
+}
